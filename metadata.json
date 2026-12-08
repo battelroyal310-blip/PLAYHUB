@@ -1,0 +1,6 @@
+{
+  "name": "PLAYHUB",
+  "description": "PLAYHUB — Discover, download, and explore Android apps and games in a modern marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

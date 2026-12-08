@@ -1,0 +1,18 @@
+{
+  "name": "playhub-backend",
+  "version": "1.1.0",
+  "description": "PLAYHUB production Node.js backend for ImageKit auth signing, APK validation/storage, signed downloads, and Firebase Admin RBAC.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase-admin": "^13.2.0",
+    "multer": "^2.5.0"
+  }
+}

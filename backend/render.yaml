@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: playhub-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GOOGLE_CLOUD_PROJECT
+        value: gen-lang-client-0285210761
+      - key: FIRESTORE_DATABASE_ID
+        value: ai-studio-android-playhub-2f42bd26-8cc3-47d5-bac4-cf113cef862e
+      - key: PRIMARY_ADMIN_EMAIL
+        value: dominuz83@gmail.com
+      - key: FIREBASE_STORAGE_BUCKET
+        value: gen-lang-client-0285210761.firebasestorage.app
+      - key: USE_FIREBASE_STORAGE
+        value: "true"
+      - key: IMAGEKIT_PUBLIC_KEY
+        sync: false
+      - key: IMAGEKIT_PRIVATE_KEY
+        sync: false
+      - key: IMAGEKIT_URL_ENDPOINT
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: DOWNLOAD_SIGNING_SECRET
+        generateValue: true
